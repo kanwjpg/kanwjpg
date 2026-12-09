@@ -67,16 +67,16 @@ class Kanawa:
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kanwjpg&show_icons=true&theme=tokyonight&title_color=22c55e&icon_color=22c55e&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanwjpg&layout=compact&theme=tokyonight&title_color=22c55e&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kanwjpg&theme=tokyonight" alt="Profile details" />
+</div>
+
+<div align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kanwjpg&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kanwjpg&theme=tokyonight" alt="Top languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=kanwjpg&theme=tokyonight&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kanwjpg&theme=tokyo-night&color=22c55e&line=22c55e&point=ffffff&hide_border=true&area=true" alt="Contribution graph" />
 </div>
 
 ---
