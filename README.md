@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2ea043&height=190&section=header&text=Kanawa&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=UI%2FUX%20%26%20Front-end%20Developer%20%C2%B7%20Indonesia&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Kanawa — UI/UX & Front-end Developer" />
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/banner.svg" width="100%" alt="Kanawa — UI/UX & Front-end Developer" />
 
 <div align="center">
 
@@ -64,21 +64,21 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 ## Tech stack
 
-| | |
-|---|---|
-| **Design** | <img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" height="36" alt="Figma, Blender" /> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" height="36" alt="HTML, CSS, JavaScript, Tailwind" /> |
-| **Back-end & data** | <img src="https://skillicons.dev/icons?i=python,mysql,firebase,cloudflare&theme=dark" height="36" alt="Python, MySQL, Firebase, Cloudflare" /> |
-| **IoT & tools** | <img src="https://skillicons.dev/icons?i=arduino,git,github,vscode&theme=dark" height="36" alt="Arduino, Git, GitHub, VS Code" /> |
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Design</b><br/><br/><img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" height="40" alt="Figma, Blender" /></td>
+    <td align="center" width="25%"><b>Front-end</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" height="40" alt="HTML, CSS, JavaScript, Tailwind" /></td>
+    <td align="center" width="25%"><b>Back-end & data</b><br/><br/><img src="https://skillicons.dev/icons?i=python,mysql,firebase,cloudflare&theme=dark" height="40" alt="Python, MySQL, Firebase, Cloudflare" /></td>
+    <td align="center" width="25%"><b>IoT & tools</b><br/><br/><img src="https://skillicons.dev/icons?i=arduino,git,github,vscode&theme=dark" height="40" alt="Arduino, Git, GitHub, VS Code" /></td>
+  </tr>
+</table>
 
 ## Highlights
 
-| Year | |
-|---|---|
-| 2026 | 🥇 **1st place** — Python category, *Lomba Merdeka Berkarya Bersama* (KodingYuk) |
-| 2026 | 🥇 **1st place** — SPPG website competition |
-| 2026 | 🥉 **3rd place** — Creative Robot, Magnet School |
-| 2026 | 🗺️ Field-tested **GeoMapping** on site in Bombana, Sulawesi Tenggara |
+- 🥇 &nbsp;**1st place** · Python category, *Lomba Merdeka Berkarya Bersama* (KodingYuk) — `2026`
+- 🥇 &nbsp;**1st place** · SPPG website competition — `2026`
+- 🥉 &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`
+- 🗺️ &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
 
 <details>
 <summary><b>More — teaching & organisations</b></summary>
@@ -93,7 +93,7 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 ## GitHub activity
 
 <div align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=kanwjpg&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=kanwjpg&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=kanwjpg&layout=compact&langs_count=6&bg_color=0d1117&title_color=2ea043&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="Top languages" />
   <br/>
   <img height="170" src="https://streak-stats.demolab.com?user=kanwjpg&background=0d1117&border=30363d&stroke=30363d&ring=2ea043&fire=2ea043&currStreakLabel=2ea043&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&border_radius=10" alt="GitHub streak" />
@@ -107,4 +107,4 @@ I start from people and flows, push the pixels until a screen feels calm, and la
   <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ea043,100:0d1117&height=110&section=footer" width="100%" alt="" />
+<p align="center"><sub>Open for projects · UI/UX & front-end — <a href="https://kanawa.id">kanawa.id</a></sub></p>
