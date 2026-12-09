@@ -10,9 +10,9 @@
 I design interfaces that feel **light and obvious**, then write the code that proves the idea survives the browser.
 I start from people and flows, push the pixels until a screen feels calm, and lately I've been wiring sensors to dashboards.
 
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/pen-tool.svg" width="16" height="16" alt="" /> &nbsp;**UI/UX & Web Designer** · Head of Creative & Media<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/cpu.svg" width="16" height="16" alt="" /> &nbsp;**IoT & Robotics** — boards, sensors, real-time data<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/presentation.svg" width="16" height="16" alt="" /> &nbsp;**Teaching** — coding & design workshops at schools
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/pen-tool.svg" width="20" height="20" alt="" /> &nbsp;**UI/UX & Web Designer** · Head of Creative & Media<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/cpu.svg" width="20" height="20" alt="" /> &nbsp;**IoT & Robotics** — boards, sensors, real-time data<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/presentation.svg" width="20" height="20" alt="" /> &nbsp;**Teaching** — coding & design workshops at schools
 
 <br/>
 
@@ -55,36 +55,46 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 <p align="center"><a href="https://kanawa.id"><b>See all case studies on kanawa.id →</b></a></p>
 
+## Side projects
+
+Small open-source tools, each one a single HTML file that opens straight in the browser.
+
+| Project | What it is | Demo |
+| --- | --- | --- |
+| [**ketik-cepat**](https://github.com/kanwjpg/ketik-cepat) | Typing speed test in Bahasa Indonesia, with challenge-a-friend links and a result card for Instagram | [Try it](https://kanwjpg.github.io/ketik-cepat/) |
+| [**jadwal-sholat**](https://github.com/kanwjpg/jadwal-sholat) | Ad-free prayer times for 34 Indonesian cities, calculated on your device | [Open](https://kanwjpg.github.io/jadwal-sholat/) |
+| [**greenhouse-sim**](https://github.com/kanwjpg/greenhouse-sim) | Greenhouse IoT simulator: sensors, actuators, auto-control and MQTT payload | [Play](https://kanwjpg.github.io/greenhouse-sim/) |
+
 ## Tech stack
 
 <table>
   <tr>
     <td width="150"><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&theme=dark" height="36" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS" /></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&theme=dark" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS" /></td>
   </tr>
   <tr>
     <td><b>Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,python,flask,php&theme=dark" height="36" alt="Node.js, Python, Flask, PHP" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,python,flask,php&theme=dark" height="48" alt="Node.js, Python, Flask, PHP" /></td>
   </tr>
   <tr>
     <td><b>Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark" height="36" alt="PostgreSQL, MySQL, Firebase" /></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark" height="48" alt="PostgreSQL, MySQL, Firebase" /></td>
   </tr>
   <tr>
     <td><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" height="36" alt="Flutter, Dart, Android" /></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" height="48" alt="Flutter, Dart, Android" /></td>
   </tr>
   <tr>
     <td><b>Cloud & tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cloudflare,netlify,git,github,vscode&theme=dark" height="36" alt="Cloudflare, Netlify, Git, GitHub, VS Code" /></td>
+    <td><img src="https://skillicons.dev/icons?i=cloudflare,netlify,git,github,vscode&theme=dark" height="48" alt="Cloudflare, Netlify, Git, GitHub, VS Code" /></td>
   </tr>
   <tr>
     <td><b>Design & hardware</b></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,blender,arduino&theme=dark" height="36" alt="Figma, Blender, Arduino" /></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,blender,arduino&theme=dark" height="48" alt="Figma, Blender, Arduino" /></td>
   </tr>
   <tr>
     <td><b>Currently learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,prisma,docker,linux,laravel,mongodb,redis&theme=dark" height="36" alt="Next.js, Prisma, Docker, Linux, Laravel, MongoDB, Redis" /></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,prisma,docker,linux,laravel,mongodb,redis&theme=dark" height="48" alt="Next.js, Prisma, Docker, Linux, Laravel, MongoDB, Redis" /></td>
   </tr>
 </table>
 
@@ -92,10 +102,10 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 ## Highlights
 
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="16" height="16" alt="" /> &nbsp;**1st place** · Python category, Lomba Merdeka Berkarya Bersama (KodingYuk) — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="16" height="16" alt="" /> &nbsp;**1st place** · SPPG website competition — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/medal.svg" width="16" height="16" alt="" /> &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/map.svg" width="16" height="16" alt="" /> &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="20" height="20" alt="" /> &nbsp;**1st place** · Python category, Lomba Merdeka Berkarya Bersama (KodingYuk) — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="20" height="20" alt="" /> &nbsp;**1st place** · SPPG website competition — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/medal.svg" width="20" height="20" alt="" /> &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/map.svg" width="20" height="20" alt="" /> &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
 
 <details>
 <summary><b>More — teaching & organisations</b></summary>
