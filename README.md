@@ -59,12 +59,36 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>Design</b><br/><br/><img src="https://skillicons.dev/icons?i=figma,blender&theme=dark" height="40" alt="Figma, Blender" /></td>
-    <td align="center" width="25%"><b>Front-end</b><br/><br/><img src="https://skillicons.dev/icons?i=html,css,js,tailwind&theme=dark" height="40" alt="HTML, CSS, JavaScript, Tailwind" /></td>
-    <td align="center" width="25%"><b>Back-end & data</b><br/><br/><img src="https://skillicons.dev/icons?i=python,mysql,firebase,cloudflare&theme=dark" height="40" alt="Python, MySQL, Firebase, Cloudflare" /></td>
-    <td align="center" width="25%"><b>IoT & tools</b><br/><br/><img src="https://skillicons.dev/icons?i=arduino,git,github,vscode&theme=dark" height="40" alt="Arduino, Git, GitHub, VS Code" /></td>
+    <td width="150"><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&theme=dark" height="36" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,python,flask,php&theme=dark" height="36" alt="Node.js, Python, Flask, PHP" /></td>
+  </tr>
+  <tr>
+    <td><b>Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark" height="36" alt="PostgreSQL, MySQL, Firebase" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" height="36" alt="Flutter, Dart, Android" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud & tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cloudflare,netlify,git,github,vscode&theme=dark" height="36" alt="Cloudflare, Netlify, Git, GitHub, VS Code" /></td>
+  </tr>
+  <tr>
+    <td><b>Design & hardware</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,blender,arduino&theme=dark" height="36" alt="Figma, Blender, Arduino" /></td>
+  </tr>
+  <tr>
+    <td><b>Currently learning</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nextjs,prisma,docker,linux,laravel,mongodb,redis&theme=dark" height="36" alt="Next.js, Prisma, Docker, Linux, Laravel, MongoDB, Redis" /></td>
   </tr>
 </table>
+
+<sub>Also in my projects: Hono · Cloudflare Workers & KV · Zod · Zustand · React Router · SQLAlchemy · Capacitor · REST APIs</sub>
 
 ## Highlights
 
