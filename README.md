@@ -1,25 +1,18 @@
+<!-- Hallmark · redesign · genre: modern-minimal · theme: custom (dark #0d1117 · accent #2ea043) · icons: Lucide only, no emoji
+     pre-emit critique: P4 H4 E4 S5 R5 V4 -->
 <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/banner.svg" width="100%" alt="Kanawa — UI/UX & Front-end Developer" />
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=2EA043&center=true&vCenter=true&width=520&height=32&lines=Simple%2C+bright+interfaces+%E2%80%94+designed%2C+then+built.;Web+apps+%C2%B7+IoT+dashboards+%C2%B7+Robotics;Student+%40+IDN+Boarding+School" alt="Designed, then built." />
-
-<br/>
-
-<a href="https://kanawa.id"><img src="https://img.shields.io/badge/Portfolio-kanawa.id-2ea043?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-<a href="https://www.instagram.com/kudugasa"><img src="https://img.shields.io/badge/Instagram-@kudugasa-2ea043?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
-<img src="https://komarev.com/ghpvc/?username=kanwjpg&label=Views&color=2ea043&style=flat-square&labelColor=0d1117" alt="Profile views" />
-
-</div>
-
-<br/>
+<p align="center">
+  <a href="https://kanawa.id"><img src="https://img.shields.io/badge/Portfolio-kanawa.id-2ea043?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
+  <a href="https://www.instagram.com/kudugasa"><img src="https://img.shields.io/badge/Instagram-@kudugasa-2ea043?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
+</p>
 
 I design interfaces that feel **light and obvious**, then write the code that proves the idea survives the browser.
 I start from people and flows, push the pixels until a screen feels calm, and lately I've been wiring sensors to dashboards.
 
-- 🎨 &nbsp;Currently: **UI/UX & Web Designer** · Head of Creative & Media
-- 🤖 &nbsp;Tinkering with: **IoT & Robotics** — boards, sensors, real-time data
-- 👨‍🏫 &nbsp;I teach what I learn — coding & design workshops at schools
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/pen-tool.svg" width="16" height="16" alt="" /> &nbsp;**UI/UX & Web Designer** · Head of Creative & Media<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/cpu.svg" width="16" height="16" alt="" /> &nbsp;**IoT & Robotics** — boards, sensors, real-time data<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/presentation.svg" width="16" height="16" alt="" /> &nbsp;**Teaching** — coding & design workshops at schools
 
 <br/>
 
@@ -36,7 +29,7 @@ I start from people and flows, push the pixels until a screen feels calm, and la
     </td>
     <td width="50%" valign="top">
       <a href="https://sppg-manager.idnkanawaalfarezelbanyu8.workers.dev/"><img src="https://kanawa.id/assets/img/works/sppg.jpg" alt="SPPG Manager screenshot" width="100%" /></a>
-      <h3>SPPG Manager &nbsp;<sub>🥇 1st place</sub></h3>
+      <h3>SPPG Manager &nbsp;<sub><img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="14" height="14" alt="" /> 1st place</sub></h3>
       Operations dashboard for a free-meal-program kitchen — live van tracking, menus & nutrition, ingredient stock and food-safety checks.
       <br/><br/>
       <a href="https://sppg-manager.idnkanawaalfarezelbanyu8.workers.dev/"><b>Live demo →</b></a>
@@ -75,10 +68,10 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 ## Highlights
 
-- 🥇 &nbsp;**1st place** · Python category, *Lomba Merdeka Berkarya Bersama* (KodingYuk) — `2026`
-- 🥇 &nbsp;**1st place** · SPPG website competition — `2026`
-- 🥉 &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`
-- 🗺️ &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="16" height="16" alt="" /> &nbsp;**1st place** · Python category, Lomba Merdeka Berkarya Bersama (KodingYuk) — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="16" height="16" alt="" /> &nbsp;**1st place** · SPPG website competition — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/medal.svg" width="16" height="16" alt="" /> &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`<br/>
+<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/map.svg" width="16" height="16" alt="" /> &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
 
 <details>
 <summary><b>More — teaching & organisations</b></summary>
