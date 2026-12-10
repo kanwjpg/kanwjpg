@@ -73,6 +73,8 @@ Everything I've shipped, in one place. Live sites first, then repos you can run 
 | **Kamil Ticket Global** | Umrah & hajj flight booking site | [Live](https://kamiltiketglobalindo.ktg-pt.com/) |
 | **VERDA Store** | Multi-brand lifestyle e-commerce | [Live](https://verda-store.netlify.app/) |
 | **kanawa.id** | My portfolio: UI/UX and front-end case studies | [Live](https://kanawa.id) · [Code](https://github.com/kanwjpg/portofolio) |
+| **Ruang Gamelan** | Generative Javanese gamelan: composes a new gending, synthesised live with Web Audio | [Live](https://kanwjpg.github.io/karya-nusantara/ruang-gamelan.html) · [Code](https://github.com/kanwjpg/karya-nusantara) |
+| **Studio Batik** | Generative batik: Kawung, Parang, Truntum and Mega Mendung drawn by code on Canvas | [Live](https://kanwjpg.github.io/karya-nusantara/studio-batik.html) · [Code](https://github.com/kanwjpg/karya-nusantara) |
 | **Ketik Cepat** | Typing speed test in Bahasa Indonesia with challenge-a-friend links | [Live](https://kanwjpg.github.io/ketik-cepat/) · [Code](https://github.com/kanwjpg/ketik-cepat) |
 | **Waktu Sholat** | Ad-free prayer times for 34 Indonesian cities, calculated on your device | [Live](https://kanwjpg.github.io/jadwal-sholat/) · [Code](https://github.com/kanwjpg/jadwal-sholat) |
 | **Greenhouse Sim** | Greenhouse IoT simulator: sensors, actuators, auto-control, MQTT payload | [Live](https://kanwjpg.github.io/greenhouse-sim/) · [Code](https://github.com/kanwjpg/greenhouse-sim) |

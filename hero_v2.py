@@ -97,7 +97,7 @@ def terminal(px, py, pw, ph):
         ("out", "design ............... ok"),
         ("out", "code ................. ok"),
         ("out", "hardware ............. ok"),
-        ("bar", "13 sites shipped"),
+        ("bar", "15 sites shipped"),
         ("cmd", "cat awards.txt"),
         ("out", "1st python · 1st web · 3rd robot"),
         ("cmd", "ping kanawa.id"),
@@ -173,7 +173,7 @@ def build():
     term_clips, term_svg = terminal(738, 54, 420, 348)
     name = "Kanawa"
     ny = 262
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Kanawa. UI/UX designer, front-end developer, IoT and robotics tinkerer, workshop teacher. 13 websites shipped; 1st place Python, 1st place web, 3rd place robotics in 2026; open for projects.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Kanawa. UI/UX designer, front-end developer, IoT and robotics tinkerer, workshop teacher. 15 websites shipped; 1st place Python, 1st place web, 3rd place robotics in 2026; open for projects.">
 <defs>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.4" fill="#000" opacity=".38"/></pattern>
 <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
@@ -235,7 +235,7 @@ def build():
 
 <!-- facts -->
 <g class="in d4" font-family="{MONO}">
-<text x="70" y="376" font-size="30" font-weight="700" fill="{TEXT}">13</text>
+<text x="70" y="376" font-size="30" font-weight="700" fill="{TEXT}">15</text>
 <text x="70" y="398" font-size="12" letter-spacing="2" fill="{MUTED}">WEBSITES SHIPPED</text>
 <path d="M236 352v50" stroke="{LINE}" stroke-width="1.5"/>
 <text x="258" y="376" font-size="30" font-weight="700" fill="{GOLD}">2×</text>
