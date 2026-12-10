@@ -1,11 +1,20 @@
-<!-- Hallmark · redesign · genre: modern-minimal · theme: custom (dark #0d1117 · accent #2ea043) · icons: Lucide only, no emoji
-     pre-emit critique: P4 H4 E4 S5 R5 V4 -->
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/banner.svg" width="100%" alt="Kanawa — UI/UX & Front-end Developer" />
+<!-- Hallmark · redesign v3 · genre: atmospheric dark · theme: custom (#0d1117 · accent #2ea043 · purple #a371f7 · cyan #39c5cf) · icons: Lucide, no emoji
+     macrostructure: Marquee Hero → proof → work → stack → awards → activity → sign-off
+     pre-emit critique: P5 H5 E4 S5 R4 V5 · animated SVGs are self-made (gen_assets.py), no third-party image services for hero/awards/quote -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/hero.svg" width="100%" alt="Kanawa: UI/UX designer, front-end developer, IoT and robotics tinkerer, workshop teacher" />
+</p>
 
 <p align="center">
-  <a href="https://kanawa.id"><img src="https://img.shields.io/badge/Portfolio-kanawa.id-2ea043?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-  <a href="https://www.instagram.com/kudugasa"><img src="https://img.shields.io/badge/Instagram-@kudugasa-2ea043?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
+  <a href="https://kanawa.id"><img src="https://img.shields.io/badge/Portfolio-kanawa.id-2ea043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: kanawa.id" /></a>
+  <a href="https://www.instagram.com/kudugasa"><img src="https://img.shields.io/badge/Instagram-@kudugasa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram: @kudugasa" /></a>
+  <a href="https://kanawa.id"><img src="https://img.shields.io/badge/Status-open_for_projects-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="Open for projects" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kanwjpg&style=for-the-badge&color=0d1117&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
+
+<br/>
+
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/sparkles.svg" width="24" height="24" alt="" /> &nbsp;About me
 
 I design interfaces that feel **light and obvious**, then write the code that proves the idea survives the browser.
 I start from people and flows, push the pixels until a screen feels calm, and lately I've been wiring sensors to dashboards.
@@ -14,9 +23,7 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/cpu.svg" width="20" height="20" alt="" /> &nbsp;**IoT & Robotics** — boards, sensors, real-time data<br/>
 <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/presentation.svg" width="20" height="20" alt="" /> &nbsp;**Teaching** — coding & design workshops at schools
 
-<br/>
-
-## Featured work
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/briefcase.svg" width="24" height="24" alt="" /> &nbsp;Featured work
 
 <table>
   <tr>
@@ -55,7 +62,7 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 <p align="center"><a href="https://kanawa.id"><b>See all case studies on kanawa.id →</b></a></p>
 
-## Every website I've built
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/globe.svg" width="24" height="24" alt="" /> &nbsp;Every website I've built
 
 Everything I've shipped, in one place. Live sites first, then repos you can run yourself.
 
@@ -77,47 +84,33 @@ Everything I've shipped, in one place. Live sites first, then repos you can run 
 
 <p align="center"><sub>Design case studies (Ruang Belajar, Transit Mini, Event Landing Kit and more) live on <a href="https://kanawa.id/work.html">kanawa.id/work</a>.</sub></p>
 
-## Tech stack
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/layers.svg" width="24" height="24" alt="" /> &nbsp;Tech stack
 
-<table>
-  <tr>
-    <td width="150"><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&theme=dark" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS" /></td>
-  </tr>
-  <tr>
-    <td><b>Back-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,python,flask,php&theme=dark" height="48" alt="Node.js, Python, Flask, PHP" /></td>
-  </tr>
-  <tr>
-    <td><b>Database</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,firebase&theme=dark" height="48" alt="PostgreSQL, MySQL, Firebase" /></td>
-  </tr>
-  <tr>
-    <td><b>Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" height="48" alt="Flutter, Dart, Android" /></td>
-  </tr>
-  <tr>
-    <td><b>Cloud & tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cloudflare,netlify,git,github,vscode&theme=dark" height="48" alt="Cloudflare, Netlify, Git, GitHub, VS Code" /></td>
-  </tr>
-  <tr>
-    <td><b>Design & hardware</b></td>
-    <td><img src="https://skillicons.dev/icons?i=figma,blender,arduino&theme=dark" height="48" alt="Figma, Blender, Arduino" /></td>
-  </tr>
-  <tr>
-    <td><b>Currently learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,prisma,docker,linux,laravel,mongodb,redis&theme=dark" height="48" alt="Next.js, Prisma, Docker, Linux, Laravel, MongoDB, Redis" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,python,flask,php,postgres,mysql,firebase,flutter,dart,androidstudio,cloudflare,netlify,git,github,vscode,figma,blender,arduino&perline=9&theme=dark" width="88%" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Node.js, Python, Flask, PHP, PostgreSQL, MySQL, Firebase, Flutter, Dart, Android, Cloudflare, Netlify, Git, GitHub, VS Code, Figma, Blender, Arduino" />
+</p>
 
-<sub>Also in my projects: Hono · Cloudflare Workers & KV · Zod · Zustand · React Router · SQLAlchemy · Capacitor · REST APIs</sub>
+<p align="center">
+  <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
+  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/REST_API-2ea043?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+</p>
 
-## Highlights
+<p align="center"><b>Currently learning</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=nextjs,prisma,docker,linux,laravel,mongodb,redis&theme=dark" height="48" alt="Next.js, Prisma, Docker, Linux, Laravel, MongoDB, Redis" />
+</p>
 
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="20" height="20" alt="" /> &nbsp;**1st place** · Python category, Lomba Merdeka Berkarya Bersama (KodingYuk) — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/trophy.svg" width="20" height="20" alt="" /> &nbsp;**1st place** · SPPG website competition — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/medal.svg" width="20" height="20" alt="" /> &nbsp;**3rd place** · Creative Robot, Magnet School — `2026`<br/>
-<img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/map.svg" width="20" height="20" alt="" /> &nbsp;**Field-tested GeoMapping** on site in Bombana, Sulawesi Tenggara — `2026`
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/award.svg" width="24" height="24" alt="" /> &nbsp;Awards & highlights
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/trophies.svg" width="100%" alt="1st place, Python category, Lomba Merdeka Berkarya 2026 · 1st place, SPPG website competition 2026 · 3rd place, Creative Robot, Magnet School 2026 · GeoMapping field-tested in Bombana, Sulawesi Tenggara 2026" />
+</p>
 
 <details>
 <summary><b>More — teaching & organisations</b></summary>
@@ -129,7 +122,7 @@ Everything I've shipped, in one place. Live sites first, then repos you can run 
 
 </details>
 
-## GitHub activity
+## <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/icons/activity.svg" width="24" height="24" alt="" /> &nbsp;GitHub activity
 
 <div align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=kanwjpg&show_icons=true&hide_rank=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=2ea043&icon_color=2ea043&text_color=c9d1d9&border_color=30363d&border_radius=10" alt="GitHub stats" />
@@ -146,4 +139,12 @@ Everything I've shipped, in one place. Live sites first, then repos you can run 
   <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<p align="center"><sub>Open for projects · UI/UX & front-end — <a href="https://kanawa.id">kanawa.id</a></sub></p>
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/quote.svg" width="75%" alt="Rotating quotes from Edsger W. Dijkstra, Kent Beck and Steve Jobs" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kanwjpg/kanwjpg/main/footer.svg" width="100%" alt="Thanks for stopping by. kanawa.id, open for projects" />
+</p>

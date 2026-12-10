@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="Awards: 1st place Python category, Lomba Merdeka Berkarya 2026; 1st place SPPG website competition 2026; 3rd place Creative Robot, Magnet School 2026; GeoMapping field-tested in Bombana, Sulawesi Tenggara 2026">
+<defs>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c0"><rect width="276" height="214" rx="16"/></clipPath><clipPath id="c1"><rect width="276" height="214" rx="16"/></clipPath><clipPath id="c2"><rect width="276" height="214" rx="16"/></clipPath><clipPath id="c3"><rect width="276" height="214" rx="16"/></clipPath>
+</defs>
+<g transform="translate(21 28)">
+<animateTransform attributeName="transform" type="translate" additive="replace" values="21 28;21 20;21 28" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+<rect width="276" height="214" rx="16" fill="#161b22" stroke="#e3b341" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1" y="1" width="274" height="92" rx="15" fill="#2b2410"/>
+<rect x="1" y="80" width="274" height="14" fill="#2b2410"/>
+<g clip-path="url(#c0)"><rect x="-120" y="0" width="70" height="214" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-120;336;336" keyTimes="0;.35;1" dur="5s" begin="0.6s" repeatCount="indefinite"/></rect></g>
+<circle cx="138" cy="58" r="34" fill="#0d1117" stroke="#e3b341" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(120 40) scale(1.5)" fill="none" stroke="#e3b341" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></g>
+<text x="138" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="1.5" fill="#e3b341">1ST PLACE</text>
+<text x="138" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">Python category</text>
+<text x="138" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Lomba Merdeka Berkarya</text>
+<text x="138" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2026</text>
+</g>
+<g transform="translate(315 28)">
+<animateTransform attributeName="transform" type="translate" additive="replace" values="315 28;315 20;315 28" dur="4s" begin="0.35s" repeatCount="indefinite"/>
+<rect width="276" height="214" rx="16" fill="#161b22" stroke="#e3b341" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1" y="1" width="274" height="92" rx="15" fill="#2b2410"/>
+<rect x="1" y="80" width="274" height="14" fill="#2b2410"/>
+<g clip-path="url(#c1)"><rect x="-120" y="0" width="70" height="214" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-120;336;336" keyTimes="0;.35;1" dur="5s" begin="0.95s" repeatCount="indefinite"/></rect></g>
+<circle cx="138" cy="58" r="34" fill="#0d1117" stroke="#e3b341" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(120 40) scale(1.5)" fill="none" stroke="#e3b341" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></g>
+<text x="138" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="1.5" fill="#e3b341">1ST PLACE</text>
+<text x="138" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">Website competition</text>
+<text x="138" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">SPPG Manager</text>
+<text x="138" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2026</text>
+</g>
+<g transform="translate(609 28)">
+<animateTransform attributeName="transform" type="translate" additive="replace" values="609 28;609 20;609 28" dur="4s" begin="0.7s" repeatCount="indefinite"/>
+<rect width="276" height="214" rx="16" fill="#161b22" stroke="#d18a5a" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1" y="1" width="274" height="92" rx="15" fill="#2b1c12"/>
+<rect x="1" y="80" width="274" height="14" fill="#2b1c12"/>
+<g clip-path="url(#c2)"><rect x="-120" y="0" width="70" height="214" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-120;336;336" keyTimes="0;.35;1" dur="5s" begin="1.2999999999999998s" repeatCount="indefinite"/></rect></g>
+<circle cx="138" cy="58" r="34" fill="#0d1117" stroke="#d18a5a" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(120 40) scale(1.5)" fill="none" stroke="#d18a5a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></g>
+<text x="138" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="1.5" fill="#d18a5a">3RD PLACE</text>
+<text x="138" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">Creative Robot</text>
+<text x="138" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Magnet School</text>
+<text x="138" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2026</text>
+</g>
+<g transform="translate(903 28)">
+<animateTransform attributeName="transform" type="translate" additive="replace" values="903 28;903 20;903 28" dur="4s" begin="1.0499999999999998s" repeatCount="indefinite"/>
+<rect width="276" height="214" rx="16" fill="#161b22" stroke="#56d364" stroke-opacity=".55" stroke-width="1.5"/>
+<rect x="1" y="1" width="274" height="92" rx="15" fill="#132a1a"/>
+<rect x="1" y="80" width="274" height="14" fill="#132a1a"/>
+<g clip-path="url(#c3)"><rect x="-120" y="0" width="70" height="214" fill="url(#shine)" transform="skewX(-18)"><animate attributeName="x" values="-120;336;336" keyTimes="0;.35;1" dur="5s" begin="1.65s" repeatCount="indefinite"/></rect></g>
+<circle cx="138" cy="58" r="34" fill="#0d1117" stroke="#56d364" stroke-opacity=".7" stroke-width="1.5"/>
+<g transform="translate(120 40) scale(1.5)" fill="none" stroke="#56d364" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15"/><path d="M15 6v15"/></g>
+<text x="138" y="132" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="19" font-weight="800" letter-spacing="1.5" fill="#56d364">FIELD-TESTED</text>
+<text x="138" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">GeoMapping</text>
+<text x="138" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="13.5" fill="#8b949e">Bombana, Sulawesi Tenggara</text>
+<text x="138" y="203" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">2026</text>
+</g>
+</svg>
