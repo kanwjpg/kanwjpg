@@ -72,7 +72,7 @@ Everything I've shipped, in one place. Live sites first, then repos you can run 
 | **AquaSense** | Greenhouse monitoring web app, built for the UJIKOM competency exam | [Live](https://ujikom-ujian.vercel.app) · [Code](https://github.com/kanwjpg/UJIKOM_UJIAN) |
 | **micro:bit IoT Dashboard** | Real-time sensor dashboard for a robotics project, powered by Firebase | [Live](https://website-iot-omega.vercel.app) · [Code](https://github.com/kanwjpg/Website-IOT) |
 | **Portfolio v1** | Earlier version of my portfolio: six static HTML pages | [Live](https://website-personal-pink-sigma.vercel.app) · [Code](https://github.com/kanwjpg/Website_Personal) |
-| **Game Zakat** | Educational web game about zakat, built for the Cendekia EDU competition | [Code](https://github.com/kanwjpg/Game_Zakat_Competition_Cendekia-EDU) |
+| **Zakat Quest** | Educational web game about zakat, built for the Cendekia EDU competition | [Live](https://kanwjpg.github.io/Game_Zakat_Competition_Cendekia-EDU/) · [Code](https://github.com/kanwjpg/Game_Zakat_Competition_Cendekia-EDU) |
 | **SPPG Web** | Python web app built for the SPPG website competition | [Code](https://github.com/kanwjpg/SPPG-WEB) |
 
 <p align="center"><sub>Design case studies (Ruang Belajar, Transit Mini, Event Landing Kit and more) live on <a href="https://kanawa.id/work.html">kanawa.id/work</a>.</sub></p>
