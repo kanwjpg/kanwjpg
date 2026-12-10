@@ -55,15 +55,27 @@ I start from people and flows, push the pixels until a screen feels calm, and la
 
 <p align="center"><a href="https://kanawa.id"><b>See all case studies on kanawa.id →</b></a></p>
 
-## Side projects
+## Every website I've built
 
-Small open-source tools, each one a single HTML file that opens straight in the browser.
+Everything I've shipped, in one place. Live sites first, then repos you can run yourself.
 
-| Project | What it is | Demo |
+| Website | What it is | Links |
 | --- | --- | --- |
-| [**ketik-cepat**](https://github.com/kanwjpg/ketik-cepat) | Typing speed test in Bahasa Indonesia, with challenge-a-friend links and a result card for Instagram | [Try it](https://kanwjpg.github.io/ketik-cepat/) |
-| [**jadwal-sholat**](https://github.com/kanwjpg/jadwal-sholat) | Ad-free prayer times for 34 Indonesian cities, calculated on your device | [Open](https://kanwjpg.github.io/jadwal-sholat/) |
-| [**greenhouse-sim**](https://github.com/kanwjpg/greenhouse-sim) | Greenhouse IoT simulator: sensors, actuators, auto-control and MQTT payload | [Play](https://kanwjpg.github.io/greenhouse-sim/) |
+| **GeoMapping** | Geological mapping platform with Web GIS terrain views and QGIS export | [Live](https://geologymapping.net/) |
+| **SPPG Manager** <sub>1st place</sub> | Operations dashboard for a free-meal-program kitchen | [Live](https://sppg-manager.idnkanawaalfarezelbanyu8.workers.dev/) |
+| **Kamil Ticket Global** | Umrah & hajj flight booking site | [Live](https://kamiltiketglobalindo.ktg-pt.com/) |
+| **VERDA Store** | Multi-brand lifestyle e-commerce | [Live](https://verda-store.netlify.app/) |
+| **kanawa.id** | My portfolio: UI/UX and front-end case studies | [Live](https://kanawa.id) · [Code](https://github.com/kanwjpg/portofolio) |
+| **Ketik Cepat** | Typing speed test in Bahasa Indonesia with challenge-a-friend links | [Live](https://kanwjpg.github.io/ketik-cepat/) · [Code](https://github.com/kanwjpg/ketik-cepat) |
+| **Waktu Sholat** | Ad-free prayer times for 34 Indonesian cities, calculated on your device | [Live](https://kanwjpg.github.io/jadwal-sholat/) · [Code](https://github.com/kanwjpg/jadwal-sholat) |
+| **Greenhouse Sim** | Greenhouse IoT simulator: sensors, actuators, auto-control, MQTT payload | [Live](https://kanwjpg.github.io/greenhouse-sim/) · [Code](https://github.com/kanwjpg/greenhouse-sim) |
+| **AquaSense** | Greenhouse monitoring web app, built for the UJIKOM competency exam | [Live](https://ujikom-ujian.vercel.app) · [Code](https://github.com/kanwjpg/UJIKOM_UJIAN) |
+| **micro:bit IoT Dashboard** | Real-time sensor dashboard for a robotics project, powered by Firebase | [Live](https://website-iot-omega.vercel.app) · [Code](https://github.com/kanwjpg/Website-IOT) |
+| **Portfolio v1** | Earlier version of my portfolio: six static HTML pages | [Live](https://website-personal-pink-sigma.vercel.app) · [Code](https://github.com/kanwjpg/Website_Personal) |
+| **Game Zakat** | Educational web game about zakat, built for the Cendekia EDU competition | [Code](https://github.com/kanwjpg/Game_Zakat_Competition_Cendekia-EDU) |
+| **SPPG Web** | Python web app built for the SPPG website competition | [Code](https://github.com/kanwjpg/SPPG-WEB) |
+
+<p align="center"><sub>Design case studies (Ruang Belajar, Transit Mini, Event Landing Kit and more) live on <a href="https://kanawa.id/work.html">kanawa.id/work</a>.</sub></p>
 
 ## Tech stack
 
