@@ -58,6 +58,22 @@ I start from people and flows, push the pixels until a screen feels calm, and la
       <a href="https://verda-store.netlify.app/"><b>Visit site →</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kanwjpg.github.io/karya-nusantara/ruang-gamelan.html"><img src="https://kanwjpg.github.io/karya-nusantara/assets/gamelan.jpg" alt="Ruang Gamelan screenshot" width="100%" /></a>
+      <h3>Ruang Gamelan</h3>
+      Generative Javanese gamelan — composes a new lancaran or ladrang in slendro or pelog, on a circular score you can edit. Every instrument is synthesised live with the Web Audio API, no samples.
+      <br/><br/>
+      <a href="https://kanwjpg.github.io/karya-nusantara/ruang-gamelan.html"><b>Play it →</b></a> &nbsp;·&nbsp; <a href="https://github.com/kanwjpg/karya-nusantara">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kanwjpg.github.io/karya-nusantara/studio-batik.html"><img src="https://kanwjpg.github.io/karya-nusantara/assets/batik.jpg" alt="Studio Batik screenshot" width="100%" /></a>
+      <h3>Studio Batik</h3>
+      Generative batik — Kawung, Parang, Truntum and Mega Mendung drawn by code on Canvas, with five colourways, canting wobble and wax crackle. Every cloth saves as a shareable code.
+      <br/><br/>
+      <a href="https://kanwjpg.github.io/karya-nusantara/studio-batik.html"><b>Open the studio →</b></a> &nbsp;·&nbsp; <a href="https://github.com/kanwjpg/karya-nusantara">Code</a>
+    </td>
+  </tr>
 </table>
 
 <p align="center"><a href="https://kanawa.id"><b>See all case studies on kanawa.id →</b></a></p>
